@@ -2,6 +2,10 @@
 
 A full-stack travel & vacation rental listing web application built with Node.js, Express, MongoDB Atlas, and EJS (MVC architecture).
 
+## Live Demo
+
+- **Live App (Render):** [https://wanderlust-1-cjxw.onrender.com](https://wanderlust-1-cjxw.onrender.com)
+
 ## Features
 
 - **Listings CRUD**: Create, view, edit, and delete property listings with client-side Bootstrap validation and server-side Joi validation.
